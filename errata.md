@@ -6,7 +6,16 @@
 
 ### 第1刷
 
-|頁              |誤  |正  |
-|:--             |:-- |:-- |
-|12章 P357 L.2   |<https://github.com/oreilly-japan/generative-dl-2e-ja/WorldModels/>     |<https://github.com/oreilly-japan/generative-dl-2e-ja/tree/main/WorldModels> |
-|付録A P465 L.10 |<https://github.com/oreilly-japan/generative-dl-2e-ja/data_download.sh> |<https://github.com/oreilly-japan/generative-dl-2e-ja/blob/main/data_download.sh> |
+|頁               |誤  |正  |
+|:--              |:-- |:-- |
+|3章 P.70 L.4     |構成されるューラルネットワーク |構成されるニューラルネットワーク |
+|12章 P.357 L.2   |<https://github.com/oreilly-japan/generative-dl-2e-ja/WorldModels/>     |<https://github.com/oreilly-japan/generative-dl-2e-ja/tree/main/WorldModels> |
+|付録A P.465 L.10 |<https://github.com/oreilly-japan/generative-dl-2e-ja/data_download.sh> |<https://github.com/oreilly-japan/generative-dl-2e-ja/blob/main/data_download.sh> |
+
+<!--
+### 第2刷まで
+
+|頁                 |誤  |正  |
+|:--                |:-- |:-- |
+|ステップ★ P.★ L.★ |★ |★ |
+ -->
